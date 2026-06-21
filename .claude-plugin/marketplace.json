@@ -1,0 +1,16 @@
+{
+  "name": "native-copy",
+  "owner": {
+    "name": "mz185"
+  },
+  "plugins": [
+    {
+      "name": "native-copy",
+      "source": "./",
+      "description": "Flips the localization default from literal translation to native-feeling copy, while preserving placeholders, ICU plurals, and file formats.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["localization", "i18n", "l10n", "translation", "copywriting"]
+    }
+  ]
+}

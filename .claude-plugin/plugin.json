@@ -1,0 +1,10 @@
+{
+  "name": "native-copy",
+  "version": "1.0.0",
+  "description": "Flips the localization default from literal translation to native-feeling copy. Treats each source string as a brief describing the UI moment, then writes each locale as a native copywriter for that market would, while preserving placeholders, ICU plurals, and file formats.",
+  "author": { "name": "mz185" },
+  "homepage": "https://github.com/mz185/native-copy",
+  "repository": "https://github.com/mz185/native-copy",
+  "license": "MIT",
+  "keywords": ["localization", "i18n", "l10n", "translation", "copywriting", "arb", "flutter"]
+}
